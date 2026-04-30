@@ -1,0 +1,2 @@
+task,N_strings,n_cores,t_sequential_sec,t_parallel_sec,speedup,efficiency,mem_seq_mb,mem_par_mb
+text_cleaning,808574,2,34.0789,15.5299,2.1944,1.0972,103.63,118.11
