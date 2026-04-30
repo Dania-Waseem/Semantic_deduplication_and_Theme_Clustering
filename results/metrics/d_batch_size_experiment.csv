@@ -1,0 +1,7 @@
+batch_size,time_sec,throughput_sps,device
+8,3.742,1336.3,cuda
+16,2.116,2362.8,cuda
+32,1.316,3800.3,cuda
+64,1.177,4249.6,cuda
+128,1.438,3477.3,cuda
+256,1.46,3424.6,cuda
