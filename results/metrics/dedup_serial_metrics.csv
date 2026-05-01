@@ -1,0 +1,2 @@
+best_threshold,best_f1,best_precision,best_recall,roc_auc,avg_precision,N_eval,serial_time_sec
+0.75,0.7334,0.649,0.8431,0.8696401176220998,0.7599600476823067,80853,127.18599592100054
