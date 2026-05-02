@@ -233,9 +233,28 @@ Research paper is in `paper/draft.pdf`.
 | **Dania Waseem** | 
 
 ---
+## 📚 References
+
+### 1. Quora Question Pairs (QQP) Dataset
+Iyer, S., et al.  
+*Quora Question Pairs Dataset*  
+Available: https://huggingface.co/datasets/quora  
 
 
+### 2. 20 Newsgroups Dataset
+Lang, K. (1995)  
+*Newsweeder: Learning to filter netnews*  
+Scikit-learn Dataset:  
+https://scikit-learn.org/stable/datasets/real_world.html#the-20-newsgroups-text-dataset  
 
+
+### 3. Sentence-BERT (SBERT)
+Reimers, N., & Gurevych, I. (2019)  
+*Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks*  
+EMNLP-IJCNLP 2019  
+https://arxiv.org/abs/1908.10084  
+
+---
 <p align="center">
   Built with &nbsp;
   <a href="https://www.sbert.net/">SBERT</a> ·
