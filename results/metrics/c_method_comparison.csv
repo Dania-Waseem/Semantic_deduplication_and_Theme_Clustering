@@ -1,0 +1,4 @@
+method,silhouette,ari,nmi
+TF-IDF KMeans (k=20),0.0075,0.0605,0.3197
+SBERT KMeans (k=20),0.0305,0.3407,0.5031
+BERTopic,N/A,0.4188,0.5745

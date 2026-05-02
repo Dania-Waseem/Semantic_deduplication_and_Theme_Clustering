@@ -1,0 +1,4 @@
+Stage,Method,Sequential (s),Parallel (s),Speedup
+Text Preprocessing,joblib threads (4 workers),2.0929,4.8159,0.4346
+SBERT Encoding,GPU batch encoding,19.1163,1.1985,15.9504
+Clustering k-sweep,joblib Parallel (all cores),217.0981,13.9919,15.5159

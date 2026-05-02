@@ -1,0 +1,2 @@
+task,cpu_time_sec,gpu_time_sec,speedup,device_used,num_docs
+sbert_encoding,19.1163,1.1985,15.9504,cuda,18295

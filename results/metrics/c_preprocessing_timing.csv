@@ -1,0 +1,2 @@
+task,sequential_sec,parallel_sec,speedup,efficiency,num_cores,num_docs
+text_cleaning,2.0929,4.8159,0.4346,0.1086,4,18295

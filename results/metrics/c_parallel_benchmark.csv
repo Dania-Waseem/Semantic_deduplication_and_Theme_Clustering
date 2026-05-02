@@ -1,0 +1,2 @@
+task,seq_algorithm,par_algorithm,sequential_sec,parallel_sec,speedup,num_cores,efficiency,peak_mem_mb
+k_sweep,KMeans,MiniBatchKMeans,217.0981,13.9919,15.5159,2,7.758,16.18
