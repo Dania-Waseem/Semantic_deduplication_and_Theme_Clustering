@@ -6,7 +6,6 @@
   <img src="https://img.shields.io/badge/Platform-Google%20Colab-F9AB00?logo=googlecolab&logoColor=white&style=flat-square"/>
   <img src="https://img.shields.io/badge/NLP-SBERT%20%7C%20TF--IDF%20%7C%20KMeans-8B5CF6?style=flat-square"/>
   <img src="https://img.shields.io/badge/PDC-MPI%20%7C%20joblib%20%7C%20FAISS%20%7C%20GPU-10B981?style=flat-square"/>
-  <img src="https://img.shields.io/badge/License-MIT-6B7280?style=flat-square"/>
 </p>
 
 ---
@@ -39,13 +38,12 @@ This project builds a **scalable NLP + parallel computing toolkit** that:
           │                                        │
           └───────────────┬────────────────────────┘
                           │
-               Shared SBERT Encoder
-          all-MiniLM-L6-v2 · 384-d · GPU batch
-                    /              \
-                   /                \
-     Deduplication Engine      Theme Clustering Engine      
-                   \                /
-                    \              /
+                     SBERT Encoder
+                    /             \
+                   /               \
+     Deduplication Engine     Theme Clustering Engine      
+                   \               /
+                    \             /
                Unified Demo Interface
         dedup check + theme label from one input
 ```
@@ -62,21 +60,17 @@ semantic-dedup-clustering/
 │   │   ├── quora_questions.csv              ← QQP raw download
 │   │   └── 20newsgroups.csv                 ← 20NG raw download
 │   ├── processed/
-│   │   ├── qqp_train.csv                    ← 80% train split
-│   │   ├── qqp_test.csv                     ← 20% test split
-│   │   └── ng_cleaned.csv                   ← cleaned 20NG docs
+│   │   ├── qqp_cleaned.csv                   
+│   │   └── ng_cleaned.csv                   
 │   └── embeddings/
 │       ├── qqp_q1_embeddings.npy            ⚠️  Large — see Google Drive
 │       ├── qqp_q2_embeddings.npy            ⚠️  Large — see Google Drive
-│       ├── qqp_test_q1_embeddings.npy       ⚠️  Large — see Google Drive
-│       ├── qqp_test_q2_embeddings.npy       ⚠️  Large — see Google Drive
 │       ├── ng_embeddings.npy                ⚠️  Large — see Google Drive
-│       ├── tfidf_vectorizer.pkl
-│       ├── tfidf_train_q1.npz
-│       ├── tfidf_train_q2.npz
+│       ├── all_sentences.pkl
+│       ├── qqp_tfidf_matrix_q1.npz
+│       ├── qqp_tfidf_matrix_q2.npz
 │       ├── tfidf_test_q1.npz
 │       ├── tfidf_test_q2.npz
-│       └── dedup_threshold.pkl
 │
 ├── 📁 notebooks/
 │   ├── A_01_preprocessing.ipynb             ← QQP load, clean, parallel benchmark
