@@ -1,0 +1,2 @@
+method,n_workers,N,serial_time_sec,parallel_time_sec,speedup,efficiency,mem_mb,p_amdahl,amdahl_bound
+joblib_parallel,2,150000,38.9804,43.8986,0.888,0.444,16.82,1.0,2.0
