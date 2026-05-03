@@ -1,0 +1,9 @@
+Pipeline,Stage,PDC Method,Sequential,Parallel,Speedup,PDC Concept
+Deduplication,Text Preprocessing (QQP),joblib threads (2 cores),34.08s,15.53s,2.19x,Data parallelism
+Deduplication,SBERT Encoding (535K questions),GPU batch encoding (T4),~1300s (est. CPU),261s,~5x,GPU acceleration
+Deduplication,Cosine Similarity (80K pairs),joblib Parallel (2 workers),38.98s,43.90s,0.89x,Shared memory parallelism
+Deduplication,MPI Distributed Similarity,mpi4py (1-8 processes),35.88s,varies,up to 4.37x,Distributed computing (MPI)
+Deduplication,FAISS ANN Search,IVFFlat + OpenMP threads,332.78s (Flat),8.93s (nprobe=1),9.27x (approx),Approximate search + OpenMP
+Clustering,Text Preprocessing (20NG),joblib threads (4 workers),2.09s,4.82s,0.43x,Data parallelism (overhead-dominated)
+Clustering,SBERT Encoding (18K docs),GPU batch encoding (T4),19.12s,1.20s,15.95x,GPU acceleration
+Clustering,KMeans k-sweep (k=15..25),joblib Parallel (all cores),217.10s,13.99s,15.52x,Task parallelism

@@ -1,0 +1,7 @@
+Question (truncated),Dedup Verdict,Dedup Sim,Theme Cluster,Theme Keywords,Theme Sim
+How do I learn machine learning from scratch?,DUPLICATE,0.8635,10,"thanks, anyone, would",0.2037
+What is the best way to learn machine learning?,DUPLICATE,0.9064,10,"thanks, anyone, would",0.2189
+How does the immune system fight viruses?,UNIQUE,0.7307,17,"one, doctor, would",0.2173
+What are the best cars to buy in 2024?,UNIQUE,0.7218,6,"car, bike, cars",0.4624
+Is God real? Does religion have scientific basis?,DUPLICATE,0.7512,8,"god, jesus, one",0.3042
+How do I encrypt my files to keep them private?,UNIQUE,0.6443,0,"key, encryption, clipper",0.2214
